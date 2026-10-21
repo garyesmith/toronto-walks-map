@@ -35,8 +35,8 @@ class MapApp {
             ["json/dissolved/green_spaces.geojson", "#adc57b", 1],
             ["json/dissolved/sidewalks.geojson", "#aaaaaa", 1],
             ["json/dissolved/water.geojson", "#91cbef", 1],
-            ["json/dissolved/buildings.geojson", "#d0b38f", 1],
-            ["json/dissolved/roadcentres.geojson", "#bbbbbb", 7]
+            ["json/dissolved/buildings.geojson", "#e7dcd3", 1],
+            ["json/dissolved/roadcentres.geojson", "#aaaaaa", 7]
         ];
 
         // json config file URLs
