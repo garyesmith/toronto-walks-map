@@ -132,7 +132,7 @@ class MapApp {
     addBasemapLayer() {
         this.map.createPane('basemap_pane');
         this.map.getPane('basemap_pane').style.zIndex = 400;
-        L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png', {
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png?key=cb1_4qiw_1_a435d4f56609ead647008adb', {
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
             subdomains: 'abcd',
             maxZoom: 17,
