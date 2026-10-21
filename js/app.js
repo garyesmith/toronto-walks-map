@@ -35,7 +35,7 @@ class MapApp {
             ["json/dissolved/green_spaces.geojson", "#adc57b", 1],
             ["json/dissolved/sidewalks.geojson", "#aaaaaa", 1],
             ["json/dissolved/water.geojson", "#91cbef", 1],
-            ["json/dissolved/buildings.geojson", "#e7dcd3", 1],
+            ["json/dissolved/buildings.geojson", "#c8b9a5", 1],
             ["json/dissolved/roadcentres.geojson", "#aaaaaa", 7]
         ];
 
