@@ -394,6 +394,8 @@ class MapApp {
             if (this.walksContent.get(this.currWalkNumber).sights[0]==feature.properties.slug) {
                 markerColor='orange'; // highlight first walk marker
             }
+            const imageExt='webp'; // default image extension for all sight images
+            console.log("ext is " + imageExt);
             var infoHtml = `
                     <div class="marker-line">
                         <div class="info-marker marker-${sight.slug} leaflet-marker-icon extra-marker extra-marker-circle-${markerColor}"></div>
@@ -401,7 +403,7 @@ class MapApp {
                     <div class="marker-meta">
                         <h2 class="info-header" id="sight-${sight.slug}">${sight.name}</h2>
                             <figure>
-                                <img src="./images/${sight.slug}.jpg" alt="${sight.name}" />`;
+                                <img src="./images/${sight.slug}.${imageExt}" alt="${sight.name}" />`;
 
             if (sight.photoLicense) {
                 infoHtml +=`    <figcaption class="credit">Photo ${sight.photoLicense} by <nobr><a href="${sight.photoUrl}" target="_blank">${sight.photoName}</a>&nbsp;&nearr;</nobr></figcaption>

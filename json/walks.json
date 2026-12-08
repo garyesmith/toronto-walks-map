@@ -5,9 +5,9 @@
         "summary": "A west-to-east overview of many of Toronto's most well-known attractions and historical sights.",
         "next": "To head back to the city centre, catch a 504 King streetcar on the far side of Cherry Street just east of the Distillery. Or consider the nearby <b>Corktown Walk</b> or <b>Canary District Walk</b>.",
         "km": "3",
-        "hours": "2",
-        "mins": "0",
-        "thumb": "cn-tower.jpg",
+        "hours": "1",
+        "mins": "30",
+        "thumb": "cn-tower.webp",
         "sights": [
             "cn-tower",
             "rogers-centre",
@@ -33,7 +33,7 @@
         "km": "3",
         "hours": "1",
         "mins": "30",
-        "thumb": "st-james-cathedral.jpg",
+        "thumb": "st-james-cathedral.webp",
         "sights": [
             "gooderham-flatiron-building",
             "berczy-park",
@@ -59,7 +59,7 @@
         "km": "2.5",
         "hours": "1",
         "mins": "15",
-        "thumb": "former-canary-restaurant.jpg",
+        "thumb": "former-canary-restaurant.webp",
         "sights": [
             "indigenous-hub",
             "former-canary-restaurant",
@@ -82,7 +82,7 @@
         "km": "3",
         "hours": "1",
         "mins": "30",
-        "thumb": "enoch-turner-schoolhouse.jpg",
+        "thumb": "enoch-turner-schoolhouse.webp",
         "sights": [
             "first-parliament-site",
             "data-centre",
@@ -100,6 +100,40 @@
             "gilead-place",
             "inglenook-school",
             "blackburn-house-site"            
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Waterfront",
+        "summary": "Meander along Toronto's underrated waterfront exploring artwork, architecture, urban beaches, parks, and promenades along Lake Ontario.",
+        "next": "To visit the Distillery District, walk 10 minutes north up Parliament Street until you reach Mill Street. To catch a 504 streetcar into the core, walk another 5 minutes north to King Street.</b>",
+        "km": "5",
+        "hours": "2",
+        "mins": "0",
+        "thumb": "amsterdam-bridge.webp",
+        "sights": [
+            "music-garden",    
+            "hto",        
+            "rees-wave-deck",
+            "marine-unit",
+            "amsterdam-bridge",
+            "harbourfront-stage",
+            "community-square",
+            "power-plant",
+            "queens-quay-terminal",
+            "sundial-folly",
+            "noronic-disaster-plaque",
+            "ferry-terminal",
+            "jack-layton-statue",
+            "water-taxis",            
+            "the-pinnacle",
+            "alice-aycock-artworks-pier-27",
+            "redpath-sugar-refinery",
+            "redpath-loading-dock",
+            "sugar-beach",
+            "waters-edge-promenade",
+            "lozano-hemmer-artwork-unfinished-arch",
+            "aqualuna"
         ]
     }
 ]

@@ -314,5 +314,115 @@
         "photoLicense": " in the public domain. Made available ",
         "photoName": "City of Toronto Archives",
         "photoUrl": "https://7078.sydneyplus.com/archive/final/Portal/Default.aspx?component=AABC&record=33a94490-09a2-4de6-a487-9fda17eae1f3"
+    },
+    {
+        "slug": "hto",
+        "name": "HTO Park",
+        "details": "The first of two so-called urban beaches along this walk, HTO park features yellow umbrellas and soft sand suitable for tanning &mdash; but not for swimming, which is forbidden in the busy harbour."
+    },
+    {
+        "slug": "music-garden",
+        "name": "Toronto's Music Garden",
+        "details": "An idyllic green park designed in collaboration with famous Cellist Yo Yo Ma, this calm oasis is a popular site for intimate music performances."
+    },
+    {
+        "slug": "rees-wave-deck",
+        "name": "Rees Wave Deck",
+        "details": "Three of these curvy wooden 'wave decks' were constructed along the waterfront in 2008 and 2009. They are an attractive and clever way to widen the sidewalks and create more public space."
+    },
+    {
+        "slug": "marine-unit",
+        "name": "Police Marine Unit",
+        "details": "From this headquarters, the Toronto Police Marine Unit patrols over 1,000 square kilometres of Lake Ontario's water, with jurisdiction that extends all the way to the US border 13 nautical miles from shore. High speed boats docked here are used for water and ice rescues."
+    },
+    {
+        "slug": "amsterdam-bridge",
+        "name": "Amsterdam Bridge",
+        "details": "This cable footbridge provides a convenient connection between two piers. This bridge was gifted to the people of Toronto by the mayor of Amsterdam in 1974. In reciprocation, a <i>Torontobrug</i> ('Toronto bridge') crosses the Amstel river in the Netherlands."
+    },
+    {
+        "slug": "harbourfront-stage",
+        "name": "Habourfront Stage",
+        "details": "Since 1991, this open air concert stage at Harbourfront has hosted countless famous musicians and performers. Catch the <i>Concerts by the Lake</i> series that runs each summer."
+    },
+    {
+        "slug": "community-square",
+        "name": "Community Square",
+        "details": "Previously home to a much-loved summer pond used by model boat enthusiasts, this area has been repurposed into a public plaza, with cooling water jets in summer and ice skating in winter."
+    },
+    {
+        "slug": "power-plant",
+        "name": "Power Plant Gallery",
+        "details": "This circa-1920s power plant, with its distinctive smokestack still intact, has been converted into a contemporary art gallery showcasing the work of Canadian and international artists."
+    },
+    {
+        "slug": "queens-quay-terminal",
+        "name": "Queen's Quay Terminal",
+        "details": "A former marine terminal has been converted into a shopping mall housing a grocery store and numerous restaurants, including some with waterfront patios."
+    },
+    {
+        "slug": "sundial-folly",
+        "name": "Sundial Folly",
+        "details": "This striking sculpture, created by John Fung and Paul Figueiredo in 1995, resembles the aftermath of an alien invasion. At least that's what it makes <i>me</i> think of. I'm sure you will have your own interpretation!"
+    },
+    {
+        "slug": "noronic-disaster-plaque",
+        "name": "Noronic Disaster Plaque",
+        "details": "This plaque honours Toronto's worst nautical disaster. In 1949, the passenger steamship <i>S. S. Noronic</i> caught fire while docked at the adjoining pier. Over 100 people died in the inferno, most of them American passengers."
+    },
+    {
+        "slug": "ferry-terminal",
+        "name": "Jack Layton Ferry Terminal",
+        "details": "This terminal provides access to the Toronto islands. If you can, set aside a day to explore them when the weather is nice. In 2027, the ferry terminal will welcome <i>Lady of the Quays</i>, a brand new all-electric ferry."
+    },
+    {
+        "slug": "jack-layton-statue",
+        "name": "Jack Layton Statue",
+        "details": "Jack Layton was a well-known progressive politician who served as a Toronto councillor, Member of Parliament, and leader of the federal NDP party. Since his death in 2011, Layton's wife Olivia Chow has served two terms as mayor of Toronto."
+    },
+    {
+        "slug": "the-pinnacle",
+        "name": "The Pinnacle",
+        "details": "Glance north &mdash; and way up &mdash; to ogle the impressive <i>SkyTower at Pinnacle One Yonge</i>. This 106-story tower is now Canada's tallest residential building. Its top floor roughly level with the main observation deck of the CN Tower."   
+    },
+    {
+        "slug": "water-taxis",
+        "name": "Water Taxis",
+        "details": "If the lines at the ferry terminal are too long (not uncommon on a nice summer weekend) consider a modest splurge for a private water taxi to take you to and from the Toronto Islands."   
+    },
+    {
+        "slug": "alice-aycock-artworks-pier-27",
+        "name": "Alice Aycock Artworks",
+        "details": "These two sculptures by American artist Alica Aycock are just a little bit off the beaten path in a peaceful condo park, and they make for great photos."   
+    },
+    {
+        "slug": "redpath-sugar-refinery",
+        "name": "Redpath Sugar Refinery",
+        "details": "When the surrounding east waterfront area was redeveloped about a decade ago, a decision was made to keep this sugar refinery active and working. Here raw sugar cane from the Caribbean is processed into sugar that is sold across Canada."   
+    },
+    {
+        "slug": "redpath-loading-dock",
+        "name": "Redpath Loading Dock",
+        "details": "If you're lucky, you'll see a massive ocean-going ship docked here after a long journey down the St. Lawrence Seaway from the Atlantic. Giant motorized claws scoop sugar from the hold into the refinery."   
+    },
+    {
+        "slug": "sugar-beach",
+        "name": "Sugar Beach",
+        "details": "The second of two non-swimmable urban beaches on the waterfront, this one has pink umbrellas, lounge chairs, and picturesque weeping willows that throw cooling shade on a hot day."
+    },
+    {
+        "slug": "waters-edge-promenade",
+        "name": "Water's Edge Promenade",
+        "details": "This long walkway is lined with comfortable benches and maple trees. If you look down, you'll notice maple leaf patterns are also integrated into the brickwork beneath your feet."
+    },
+    {
+        "slug": "lozano-hemmer-artwork-unfinished-arch",
+        "name": "Unfinished Arch",
+        "details": "Installed in the summer of 2026, Lozano Hemmer's <i>Unfinished Arch</i> is exactly that. But you can finish it yourself! Take a moment to stand by the open end, touch it to close the connection, and watch the arch light up."
+    },
+    {
+        "slug": "aqualuna",
+        "name": "Aqualuna",
+        "details": "Condo buildings in Toronto sprout like weeds, but few are very remarkable. Aqualuna is an exception, turning heads since day one with its distinctive curvy terraced exterior and intricate balconies."
     }
 ]
