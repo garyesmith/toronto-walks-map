@@ -204,7 +204,7 @@ p {
     z-index: 1;
     display: inline-block;
     text-align: center;
-    padding: 5px 15px 2px 15px;
+    padding: 5px 15px 4px 15px;
     background-color: #13537d;
     color: white;
 }
@@ -242,9 +242,7 @@ ul#walk-list {
     font-size: 1.0rem;
     max-height: 0;
     transition: max-height 0.3s ease-out;
-    overflow-x: hidden;
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
+    overflow: hidden;
 }
 ul#walk-list li {
     border-top: 1px solid white;
@@ -280,7 +278,7 @@ ul#walk-list li.current:hover {
     background-color: transparent;
 }
 ul#walk-list.open {
-    max-height: 70vh;
+    max-height: 1200px;
 }
 #about-content {
     width: 100%;
@@ -393,24 +391,53 @@ ul#walk-list.open {
 @media (max-width: 768px) {
     .container {
         flex-direction: column-reverse;
+        min-height: 0;
     }
 
     #info {
         width: 100%;
+        flex: 5 1 0;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
         border-right: none;
         border-top: 2px solid #444444;
-        padding: 0; 
-        flex: 5;
+        padding: 0;
+        overflow: hidden;
     }
 
     #map {
         width: 100%;
-        flex: 3;
+        height: auto;
+        flex: 3 1 0;
+        min-height: 0;
     }
 
     #sights {
         width: 100%;
+        height: auto;
+        flex: 1 1 0;
+        min-height: 0;
         padding: 16% 4% 60vh 4%;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    header {
+        position: relative;
+        height: auto;
+        flex: 0 0 auto;
+    }
+
+    ul#walk-list {
+        max-height: 0;
+        overflow: hidden;
+    }
+
+    ul#walk-list[style*="max-height: 1200px"] {
+        max-height: 50vh !important;
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
     }
 
     #info figure img {
@@ -428,6 +455,7 @@ ul#walk-list.open {
     #info figure a.show-credit {
         bottom: 3%;
     }
+
     #info figure figcaption.credit {
         bottom: 0;
         height: 45%;
@@ -443,11 +471,18 @@ ul#walk-list.open {
     #what-next h3 {
         font-size: 22px;
     }
+
     h2 {
         margin-bottom: 3%;
     }
+
     h2#this-walk {
         font-size: 0.9rem;
+    }
+}
 
+@media (max-width: 330px) {
+    ul#walk-list li img {
+        display: none;
     }
 }

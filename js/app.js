@@ -394,7 +394,7 @@ class MapApp {
             if (this.walksContent.get(this.currWalkNumber).sights[0]==feature.properties.slug) {
                 markerColor='orange'; // highlight first walk marker
             }
-            const imageExt='webp'; // default image extension for all sight images
+            const imageExt='webp'; // default image extension for all sight
             console.log("ext is " + imageExt);
             var infoHtml = `
                     <div class="marker-line">
