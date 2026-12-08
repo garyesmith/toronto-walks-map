@@ -479,6 +479,10 @@ ul#walk-list.open {
     h2#this-walk {
         font-size: 0.9rem;
     }
+    #about {
+        font-size: 1.25rem;
+        margin-top: 3px;
+    }
 }
 
 @media (max-width: 330px) {
