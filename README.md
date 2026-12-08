@@ -6,15 +6,17 @@ The app is has been published live at [https://torontowalks.ca](https://torontow
 
 **Available Walks**
 
-Currently, the app is populated with four walks:
+Currently, the app is populated with five walks:
 
-- *CN Tower to Distillery Walk:* A west-to-east overview of many of Toronto's most well-known attractions and historical sights.
+- *CN Tower to Distillery:* A west-to-east overview of many of Toronto's most well-known attractions and historical sights.
 
-- *Old Town Toronto Walk:* A clockwise circuit of Toronto's oldest neighbourhood.
+- *Old Town Toronto:* A clockwise circuit of Toronto's oldest neighbourhood.
 
-- *Canary District Walk:* One of Toronto's newest neighbourhoods, built on industrial lands repurposed for the 2015 Pan Am Games.
+- *Canary District:* One of Toronto's newest neighbourhoods, built on industrial lands repurposed for the 2015 Pan Am Games.
 
-- *Corktown Walk:* Explore one of Toronto's oldest neighbourhoods, a working class area built by Irish immigrants.
+- *Corktown:* Explore one of Toronto's oldest neighbourhoods, a working class area built by Irish immigrants.
+
+- *Waterfront:* Meander along Toronto's underrated waterfront exploring artwork, architecture, urban beaches, parks, and promenades along Lake Ontario.
 
 **Implementation Notes**
 
